@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <h2>Admin Dashboard</h2>
+            <button class="secondary" onclick="logout()">Logout</button>
+        </div>
+
+        <h3>Create Department</h3>
+        <input id="deptName" placeholder="Department name">
+        <button onclick="createDepartment()">Add</button>
+
+        <h3>Create Employee</h3>
+        <input id="empName" placeholder="Name">
+        <input id="empEmail" placeholder="Email">
+        <input id="empPassword" placeholder="Password">
+
+        <select id="empDept">
+            <option value="">Select Department</option>
+        </select>
+
+        <button onclick="createEmployee()">Create</button>
+
+        <h3 class="mt-20">Employees</h3>
+        <ul id="employeeList"></ul>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        loadDepartments();
+        listEmp();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <h2>Employee Dashboard</h2>
+            <button class="secondary" onclick="logout()">Logout</button>
+        </div>
+
+        <div id="profile"></div>
+
+        <div class="mt-20">
+            <button onclick="punchIn()">Punch In</button>
+            <button onclick="punchOut()">Punch Out</button>
+        </div>
+
+        <p id="status"></p>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        loadEmployeeProfile();
+    </script>
+</body>
+
+</html>
